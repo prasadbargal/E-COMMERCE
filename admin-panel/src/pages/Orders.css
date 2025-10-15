@@ -1,0 +1,26 @@
+.admin-orders-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.orders-table th,
+.orders-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.orders-table th {
+  background-color: #f2f2f2;
+}
+
+.error-message {
+  color: red;
+  margin-top: 10px;
+}
